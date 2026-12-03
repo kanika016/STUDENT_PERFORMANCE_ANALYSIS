@@ -1,6 +1,5 @@
 
 # Student Performance Analysis
-
 ## About the Project
 This project analyses student academic performance
 using Python.
